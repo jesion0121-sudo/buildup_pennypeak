@@ -1,3 +1,4 @@
-export default function TimelinePage(){
-  return <h1>타임라인</h1>
+// 설명
+export default function TimelinePage() {
+  return <h1>제목</h1>
 }
